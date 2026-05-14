@@ -20,7 +20,6 @@ The goal of this project is to detect suspicious/fake reviews using both Machine
 - GRU
 - BiLSTM
 
----
 
 ## NLP Techniques
 
@@ -33,7 +32,7 @@ The project includes multiple NLP preprocessing and representation techniques su
 - TF-IDF Vectorization
 - GloVe Word Embeddings
 
----
+
 
 ## Deep Learning Concepts Applied
 
@@ -48,7 +47,6 @@ During this project, different NLP and Deep Learning concepts were explored and 
   - Dropout
   - L1/L2 Regularization
 
----
 
 ## Model Evaluation
 
@@ -60,13 +58,13 @@ The models were evaluated using:
 
 The project also involved experimenting with different architectures and analyzing model performance and overfitting behavior.
 
----
+
 
 ## GUI Application
 
 A desktop GUI application was built using Tkinter to allow users to enter a review and receive predictions from multiple models in real time.
 
----
+
 
 ## GUI 
 ![alt text](<Screenshot 2026-05-14 152941.png>)
