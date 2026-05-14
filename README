@@ -1,0 +1,88 @@
+# Fake Product Review Detection System
+
+## Overview
+
+This project is an NLP-based system designed to classify product reviews as either **Real** or **Fake**.
+
+Many online businesses use misleading or fabricated reviews to increase product ratings and influence customers.  
+The goal of this project is to detect suspicious/fake reviews using both Machine Learning and Deep Learning approaches.
+
+
+
+## Models Used
+
+### Machine Learning
+- Logistic Regression
+- Naive Bayes
+
+### Deep Learning
+- CNN
+- GRU
+- BiLSTM
+
+---
+
+## NLP Techniques
+
+The project includes multiple NLP preprocessing and representation techniques such as:
+
+- Text Cleaning
+- Stopword Removal
+- Tokenization
+- Padding Sequences
+- TF-IDF Vectorization
+- GloVe Word Embeddings
+
+---
+
+## Deep Learning Concepts Applied
+
+During this project, different NLP and Deep Learning concepts were explored and implemented, including:
+
+- Semantic Representation
+- Word Embeddings
+- Sequence Modeling
+- Local Pattern Detection using CNN
+- Context Understanding using GRU and BiLSTM
+- Regularization Techniques:
+  - Dropout
+  - L1/L2 Regularization
+
+---
+
+## Model Evaluation
+
+The models were evaluated using:
+
+- Accuracy
+- Confusion Matrix
+- Classification Report
+
+The project also involved experimenting with different architectures and analyzing model performance and overfitting behavior.
+
+---
+
+## GUI Application
+
+A desktop GUI application was built using Tkinter to allow users to enter a review and receive predictions from multiple models in real time.
+
+---
+
+## GUI 
+![alt text](<Screenshot 2026-05-14 152941.png>)
+![alt text](<Screenshot 2026-05-14 152953.png>)
+
+## Technologies Used
+
+- Python
+- Scikit-learn
+- TensorFlow / Keras
+- NLP
+- GloVe
+- Tkinter
+
+
+
+## Project Goal
+
+This project was mainly built as a practical learning journey to deeply understand how NLP and Deep Learning models process and classify text data.
